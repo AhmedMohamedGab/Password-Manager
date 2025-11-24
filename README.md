@@ -19,9 +19,8 @@ A simple, secure password manager implemented for .NET 10. Stores, retrieves and
 ## Features
 
 - Add, update, list, and remove credential entries.
-- Secure storage using OS-native secure stores or configured encryption.
-- Command-line interface and library components for integration.
-- Unit tests for core functionality.
+- Secure storage using configured encryption.
+- Command-line interface.
 
 ## Prerequisites
 
